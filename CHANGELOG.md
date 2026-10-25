@@ -1,3 +1,7 @@
+## Unreleased
+
+- Fix: MacOS. A last-window close that quits the app now calls `MacosPlatformParams.onTerminate` like Cmd+Q does, instead of terminating without reaching Dart.
+
 ## 2.1.0
 
 - Breaking. Material and Cupertino moved to `material_ui` and `cupertino_ui`. Flutter >=3.47.
